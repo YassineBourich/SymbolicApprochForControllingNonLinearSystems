@@ -273,7 +273,7 @@ This implementation is based on symbolic control theory for continuous systems:
 - **Backward Reachability**: Computing reachable sets for reachability specifications
 - **Product Construction**: Combining system model with specification automata
 
-## Supervison
+## Supervisors
 
 Pr. Adnane SAOUD
 
